@@ -1,51 +1,66 @@
-College Outpass API
+# College Outpass API
 
-A backend API built with FastAPI to manage and automate student outpass requests, approvals, and tracking for college campuses.
+A backend API built with **FastAPI** to manage and automate student outpass requests, approvals, and tracking for college campuses.
 
-Tech Stack
+## Tech Stack
 
-• Framework: FastAPI (Python)
-• Package Manager: uv
-• Containerization: Docker
+* **Framework:** FastAPI (Python)
+* **Package Manager:** `uv`
+* **Containerization:** Docker
 
-Project Structure
+## Project Structure
 
-Show Code
-Download diagram SVG
+```text
+college_outpass/
+├── app/                  # FastAPI application, routes, and models
+├── src/college_outpass/  # Core package logic
+├── Dockerfile            # Container build instructions
+├── pyproject.toml        # Project metadata and dependencies
+└── uv.lock               # Locked dependency versions
+```
 
-Getting Started
+## Getting Started
 
+### Prerequisites
 
-Prerequisites
+* [uv](https://astral.sh) (for local development)
+* [Docker](https://docker.com) (for containerized execution)
 
-• uv (for local development)
-• Docker (for containerized execution)
+### Local Setup (with `uv`)
 
-Local Setup (with uv)
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd college_outpass
+   ```
 
-1. Clone the repository:bash
-git clone https://github.com/mhlohh/college_outpass.git
-cd college_outpass
-Use code with caution.
-2. Install dependencies:bash
-uv sync
-Use code with caution.
-3. Configure environment variables:
-Create a .env file in the root directory and add your required configuration (e.g., database URL, secret keys).
-4. Run the development server:bash
-uv run uvicorn app.main:app --reload
-Use code with caution.
-The API will be available at http://localhost:8000 (interactive docs at http://localhost:8000/docs).
+2. **Install dependencies:**
+   ```bash
+   uv sync
+   ```
 
-Running with Docker
+3. **Configure environment variables:**
+   Create a `.env` file in the root directory and add your required configuration (e.g., database URL, secret keys).
 
-1. Build the image:bash
-docker build -t college-outpass .
-Use code with caution.
-2. Run the container:bash
-docker run -d -p 8000:8000 --env-file .env --name outpass-api college-outpass
-Use code with caution.
+4. **Run the development server:**
+   ```bash
+   uv run uvicorn app.main:app --reload
+   ```
+   The API will be available at `http://localhost:8000` (interactive docs at `http://localhost:8000/docs`).
 
-License
+### Running with Docker
 
-This project is open-source and available under the MIT License
+1. **Build the image:**
+   ```bash
+   docker build -t college-outpass .
+   ```
+
+2. **Run the container:**
+   ```bash
+   docker run -d -p 8000:8000 --env-file .env --name outpass-api college-outpass
+   ```
+
+## License
+
+This project is open-source and available under the [MIT License](LICENSE).
+
