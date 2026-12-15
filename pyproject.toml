@@ -8,7 +8,9 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi[standard]>=0.166.0",
+    "fastapi[standard]>=0.168.1",
+    "pydantic>=2.14.4",
+    "uvicorn>=0.57.0",
 ]
 
 [project.scripts]
