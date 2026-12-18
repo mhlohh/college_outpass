@@ -10,8 +10,8 @@ class Status(str, Enum):
 class Outpass(BaseModel):
     reason:str = Field(...,min_length=5, max_lenght = 255)
     out_time: datetime
-    id:str
-    course:str
+    id:str = Field(...,min_length=5, max_lenght=15)
+    course:str = Field(..., min_length=3, max_length=10)
     inside_time:datetime
     hod:Status
     mentor:Status
